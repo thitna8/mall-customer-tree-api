@@ -7,7 +7,7 @@ app = FastAPI(title="Mall Customer Decision Tree API")
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],  # for learning
+    allow_origins=["https://mall-customer-tree-frontend-final.vercel.app"],  
     allow_methods=["*"],
     allow_headers=["*"],
 )
